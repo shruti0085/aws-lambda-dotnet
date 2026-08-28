@@ -243,3 +243,16 @@ dotnet new lambda.EmptyFunction --name BlogFunction --profile default --region u
 ### Yeoman (Deprecated)
 
 The Yeoman generators have been deprecated in favor of the new **dotnet new** templates. They will not be migrated from the older project.json based project system.
+
+## Contributing
+
+Contributions to this repository are welcome! Here's how you can help:
+
+1. **Fork** the repository and create a feature branch.
+2. **Make your changes** — ensure they follow the existing code style and conventions.
+3. **Add or update tests** as appropriate for your changes.
+4. **Submit a Pull Request** with a clear description of the changes and the motivation behind them.
+
+Please review the [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md) before submitting.
+
+For bug reports or feature requests, please open an issue describing the problem or enhancement in detail.
